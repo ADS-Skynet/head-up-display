@@ -53,29 +53,27 @@ hud-viewer/
     ├── mock_data.py
     ├── run.py
     └── viewer.html
----
+```
 
-## 🚀 How to Run
+---
+## 🚀 How to Run 
 
 ### 1. Connect to JetRacer
-
 ```bash
 ssh baek@jetracer
+```
 
 ### 2. Run the server
-cd ~/hud/hud-viewer
-python src/run.py
 
-Expected output:
+```bash 
+cd ~/hud/hud-viewer python src/run.py 
+```
 
-* Running on http://127.0.0.1:8090
-### 3. Open in browser
-http://<JETRACER_IP>:8090
+Expected output: * Running on http://127.0.0.1:8090 
 
-Example:
+### 3. Open in browser 
 
-http://192.168.86.51:8090
-
-Or via VS Code port forwarding:
-
-http://localhost:8090
+```bash
+http://<JETRACER_IP>:8090 
+```
+Example: http://192.168.86.51:8090 Or via VS Code port forwarding: http://localhost:8090
