@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hud-viewer"
+version = "0.1.0"
+description = "DCAS HUD Viewer for Drowsiness Monitoring (Mock Data)"
+readme = "README.md"
+requires-python = ">=3.10"
+
+authors = [{ name = "Kijin Baek" }]
+
+# 🔹 지금은 최소 구성 (Flask만)
+dependencies = [
+    "flask>=2.3.0,<4.0.0",
+]
+
+# 나중에 실행 명령어용
+[project.scripts]
+hud-viewer = "viewer.run:main"
+
+# 🔹 src 폴더를 패키지로 사용
+[tool.setuptools]
+package-dir = {"viewer" = "src"}
+packages = ["viewer"]
+
+# 🔹 HTML 파일도 패키지에 포함
+[tool.setuptools.package-data]
+viewer = ["*.html"]
